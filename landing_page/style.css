@@ -1,0 +1,111 @@
+/*reset*/
+/*fungsinya margin buat ngasih jarak kosong di bagian luar suatu elemen.
+ Jadi margin bikin elemen satu sama lain 
+nggak nempel dan kelihatan lebih rapi.
+
+* {margin:0 padding: 0;box-sizing: border-box;}
+
+/*GLOBAL*/
+/*fungsi font-family buat ngatur jenis huruf yang dipakai pada teks.
+ Dengan font-family, kita bisa bikin tulisan kelihatan formal, santai,
+  atau unik sesuai kebutuhan.*/
+
+/*fungsicolor buat ngatur warna pada tulisan atau elemen.
+ Dengan color, tampilan jadi lebih menarik,
+  nggak membosankan, dan bisa bikin tulisan lebih jelas serta mudah dibaca.*/
+
+/*fungsi line heigt buat ngatur jarak antar baris teks. Dengan line-height,
+ tulisan jadi nggak terlalu rapat atau terlalu renggang, sehingga lebih nyaman dibaca.*/
+
+ /*fungsi margin tu fungsinya buat ngasih jarak kosong di bagian luar suatu elemen.
+  Jadi margin bikin elemen satu sama lain nggak nempel dan kelihatan lebih rapi.*/
+
+/*fungsi baground buat ngasih tampilan dasar di belakang suatu elemen, bisa berupa warna atau gambar. 
+Background bikin tampilan jadi lebih menarik dan juga membantu biar tulisan atau isi di depannya 
+kelihatan lebih jelas.*/
+
+/*fungsi padding buat ngasih jarak di dalam elemen, yaitu antara isi (teks/gambar) dengan pinggir kotaknya.
+   Padding bikin isi nggak nempel ke tepi, jadi kelihatan lebih rapi 
+   dan nyaman dibaca.*/
+
+
+body {font-family: Arial, sans-serif;color:aqua;line-height: 1.6}
+    .container {width: 90%,mas-width: 900px; margin: auto;}
+    a {:text-decoration: none; color: inherit}/* HEADER */
+    .header {background: #1e3a8a; color: white; padding: 15px 0;}
+    .logo {font-size: 22px;}
+    .nav a {margin-right: 15px;}
+    
+    /* HERO */
+
+ /* fungsi bagroundfungsinya buat ngasih tampilan dasar di belakang suatu elemen, bisa berupa warna atau gambar.
+     Background bikin tampilan jadi lebih menarik dan 
+     juga membantu biar tulisan atau isi di depannya kelihatan lebih jelas.*/
+
+/*fungsi text alignbuat ngatur posisi perataan teks, misalnya rata kiri, rata kanan, rata tengah,
+      atau rata kiri-kanan. Dengan text-align, tampilan tulisan jadi lebih rapi dan sesuai kebutuhan.*/
+
+ /*fungsi paddingngasih jarak di dalam elemen, yaitu antara isi (teks/gambar) dengan pinggir kotaknya.
+       Padding bikin isi nggak nempel ke tepi, jadi kelihatan lebih rapi dan nyaman dibaca.*/
+
+/* fungsi margin-bottom  buat ngasih jarak di bagian bawah suatu elemen. Jadi elemen yang ada di bawahnya
+       nggak nempel dan tampilannya jadi lebih rapi.*/
+
+    .hero {background: #e5e7eb; text-align: center; padding: 60px 0;}
+    .hero h2 {margin-bottom: 15px;}
+    
+    /* BUTTON */ 
+     
+    /* fungsi displaybuat ngatur cara sebuah elemen ditampilkan. Misalnya mau ditampilkan sebaris, berbentuk blok,
+     atau bahkan disembunyikan.*/
+
+    /* fungsi margn-top fungsinya buat ngasih jarak kosong di bagian atas suatu elemen. Jadi elemen yang ada
+     di atasnya nggak nempel langsung, dan tampilannya jadi lebih rapi dan enak dilihat.*/
+
+     /* fungsi baground ngasih tampilan dasar di belakang suatu elemen, bisa berupa warna atau gambar.
+      Background bikin tampilan jadi lebih menarik dan juga membantu biar tulisan atau isi di depannya kelihatan lebih jelas.*/
+
+    /* fngsi color  buat ngatur warna pada tulisan atau elemen. Dengan color, tampilan jadi lebih menarik,
+     nggak membosankan, dan bisa bikin tulisan lebih jelas serta mudah dibaca.*/
+
+     /* border-radiusfungsinya buat ngatur tingkat kelengkungan sudut sebuah elemen, biasanya kotak atau gambar.
+      Jadi sudut bisa tajam, sedikit melengkung, atau bulat total.*/
+
+    .btn {display: inline-block;margin-top: 20px; padding: 10px 20px; background: #1e3a8a; color: white; border-radius: 4px;}
+
+    /* SECTION */ 
+     /*
+         Fungsi padding adalah untuk mengatur jarak dalam suatu elemen.
+         Fungsi margin-bottom: 15px adalah untuk memberikan ruang kosong di bawah elemen
+         Fungsi background adalah untuk mengatur latar belakang elemen
+     
+     */
+     .section {padding: 50px 0;}
+     .section h2 {margin-bottom: 15px;}
+     .light {background: #f9fafb;}
+     /* LIST */ 
+     /*
+         Fungsi margin-left: 20px adalah untuk mengatur jarak luar di sisi kiri suatu elemen
+         Fungsi margin-bottom: 8px adalah untuk memberikan ruang kosong di bawah elemen
+     
+     */
+     .list {margin-left: 20px;}
+     .list li {margin-bottom: 8px;}
+     /* CTA */
+     /*
+         Fungsi background adalah untuk mengatur latar belakang elemen.
+         Fungsi color adalah untuk mengatur warna pada teks dan bisa pula background.
+         Fungsi text-align: center untuk mengatur perataan teks secara horizontal di dalam suatu elemen
+         Fungsi Padding adalah untuk mengatur jarak dalam suatu elemen
+     */
+     .cta {background: #1e3a8a; color: white; text-align: center; padding: 6px 0;}
+     /* FOOTER */
+     /*
+         Fungsi background adalah untuk mengatur latar belakang elemen.
+         Fungsi color adalah untuk mengatur warna pada teks dan bisa pula background.
+         Fungsi text-align: center untuk mengatur perataan teks secara horizontal di dalam suatu elemen
+         Fungsi Padding adalah untuk mengatur jarak dalam suatu elemen
+     */
+     
+     */
+     .footer {background: #111827; color: white; text-align: center; padding: 15px 0;}
